@@ -1,0 +1,425 @@
+{
+  "trip": {
+    "name": "France + Catalonia 2026 — Nice → Barcelona",
+    "start_date": "2026-06-12",
+    "end_date": "2026-06-20",
+    "travelers": ["James", "friends"],
+    "summary": "Nine-day drive: Nice → Verdon (Moustiers) → Luberon (Gordes) → Cassis (Calanques) → Collioure → Barcelona."
+  },
+  "days": [
+    {
+      "date": "2026-06-12",
+      "day_num": 1,
+      "label": "Nice — Arrival",
+      "lodging": {
+        "name": "Nice (hotel TBD)",
+        "city": "Nice, France",
+        "lat": 43.7034,
+        "lon": 7.2663
+      },
+      "notes": "Land, check in, easy dinner, sleep. No pressure.",
+      "stops": [
+        {
+          "name": "Nice Côte d'Azur Airport (NCE)",
+          "kind": "arrival",
+          "lat": 43.6584,
+          "lon": 7.2159,
+          "notes": "Arrival airport. Rental car pickup here."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-13",
+      "day_num": 2,
+      "label": "Nice — Full Day (Old Town, Èze, Castle Hill)",
+      "lodging": {
+        "name": "Nice (hotel TBD)",
+        "city": "Nice, France",
+        "lat": 43.7034,
+        "lon": 7.2663
+      },
+      "notes": "Morning markets → Chagall → Èze → back for Castle Hill at golden hour → Old Town dinner.",
+      "stops": [
+        {
+          "name": "Cours Saleya (Market)",
+          "kind": "morning",
+          "lat": 43.6952,
+          "lon": 7.2756,
+          "notes": "Flower & produce market. Closed Mondays for produce."
+        },
+        {
+          "name": "Musée National Marc Chagall",
+          "kind": "museum",
+          "lat": 43.7146,
+          "lon": 7.2615,
+          "notes": "Closed Tuesdays. May–Oct generally 10am–6pm. Check lunch closure day-of."
+        },
+        {
+          "name": "Èze Village",
+          "kind": "village",
+          "lat": 43.7280,
+          "lon": 7.3614,
+          "notes": "Hilltop medieval village."
+        },
+        {
+          "name": "Jardin Exotique d'Èze",
+          "kind": "garden",
+          "lat": 43.7283,
+          "lon": 7.3614,
+          "notes": "Cliff-top garden. Best for views over the Med."
+        },
+        {
+          "name": "Nietzsche Trail (Èze → Èze-sur-Mer)",
+          "kind": "hike-optional",
+          "lat": 43.7245,
+          "lon": 7.3623,
+          "notes": "Optional descent if energy is good. ~45 min down, steep."
+        },
+        {
+          "name": "Castle Hill (Colline du Château)",
+          "kind": "viewpoint",
+          "lat": 43.6953,
+          "lon": 7.2796,
+          "notes": "Sunset over the Baie des Anges."
+        },
+        {
+          "name": "Vieux Nice (Old Town)",
+          "kind": "neighborhood",
+          "lat": 43.6962,
+          "lon": 7.2760,
+          "notes": "Dinner. Walk it slowly."
+        },
+        {
+          "name": "La Cave Romagnan",
+          "kind": "dinner",
+          "lat": 43.7042,
+          "lon": 7.2685,
+          "notes": "Natural-wine spot. Reserve."
+        },
+        {
+          "name": "Lavomatique",
+          "kind": "drink-maybe",
+          "lat": 43.6972,
+          "lon": 7.2719,
+          "notes": "Maybe nightcap."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-14",
+      "day_num": 3,
+      "label": "Nice → Moustiers + Verdon Afternoon",
+      "lodging": {
+        "name": "Moustiers-Sainte-Marie (lodging TBD)",
+        "city": "Moustiers-Sainte-Marie, France",
+        "lat": 43.8467,
+        "lon": 6.2222
+      },
+      "notes": "Leave early. Drop bags, wander village, climb to chapel, then Verdon afternoon (Sainte-Croix swim/kayak + gorge viewpoints).",
+      "drive_from": {"lat": 43.7034, "lon": 7.2663, "name": "Nice"},
+      "stops": [
+        {
+          "name": "Moustiers-Sainte-Marie (Village)",
+          "kind": "village",
+          "lat": 43.8467,
+          "lon": 6.2222,
+          "notes": "Pottery village under the cliff. Drop bags here."
+        },
+        {
+          "name": "Notre-Dame de Beauvoir Chapel",
+          "kind": "viewpoint",
+          "lat": 43.8483,
+          "lon": 6.2238,
+          "notes": "Climb above the village. ~30 min up, signature Moustiers sight."
+        },
+        {
+          "name": "Lac de Sainte-Croix",
+          "kind": "lake",
+          "lat": 43.7700,
+          "lon": 6.1500,
+          "notes": "Swim / kayak. Rentals at Les Salles-sur-Verdon side."
+        },
+        {
+          "name": "Gorges du Verdon — Galetas Bridge",
+          "kind": "viewpoint",
+          "lat": 43.7641,
+          "lon": 6.2095,
+          "notes": "Where the lake meets the gorge. Great photo + paddleboat launch."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-15",
+      "day_num": 4,
+      "label": "Verdon Full Day — Route des Crêtes + Lake",
+      "lodging": {
+        "name": "Moustiers-Sainte-Marie (lodging TBD)",
+        "city": "Moustiers-Sainte-Marie, France",
+        "lat": 43.8467,
+        "lon": 6.2222
+      },
+      "notes": "Drive the Route des Crêtes loop, stop at belvederes around La Palud, lake time in the afternoon. NOT the all-day Sentier Blanc-Martel unless the group wants a real canyon hike.",
+      "stops": [
+        {
+          "name": "La Palud-sur-Verdon",
+          "kind": "village",
+          "lat": 43.7864,
+          "lon": 6.3514,
+          "notes": "Loop start/end for Route des Crêtes."
+        },
+        {
+          "name": "Route des Crêtes — Belvédère de l'Escalès",
+          "kind": "viewpoint",
+          "lat": 43.7838,
+          "lon": 6.3818,
+          "notes": "Best of the cliffside overlooks. Big drop."
+        },
+        {
+          "name": "Belvédère du Col d'Illoire",
+          "kind": "viewpoint",
+          "lat": 43.7556,
+          "lon": 6.2786,
+          "notes": "Western end of the gorge route. Sweeping view back into the canyon."
+        },
+        {
+          "name": "Lac de Sainte-Croix (afternoon swim)",
+          "kind": "lake",
+          "lat": 43.7700,
+          "lon": 6.1500,
+          "notes": "Cool off after the morning loop."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-16",
+      "day_num": 5,
+      "label": "Moustiers → Gordes (Luberon)",
+      "lodging": {
+        "name": "Gordes (lodging TBD)",
+        "city": "Gordes, France",
+        "lat": 43.9114,
+        "lon": 5.2002
+      },
+      "notes": "Drive into the Luberon. Sénanque Abbey + slow Gordes wander + sunset dinner.",
+      "drive_from": {"lat": 43.8467, "lon": 6.2222, "name": "Moustiers"},
+      "stops": [
+        {
+          "name": "Gordes (Hilltop Village)",
+          "kind": "village",
+          "lat": 43.9114,
+          "lon": 5.2002,
+          "notes": "Drop bags. Photo from the classic viewpoint on the approach road."
+        },
+        {
+          "name": "Abbaye Notre-Dame de Sénanque",
+          "kind": "abbey",
+          "lat": 43.9264,
+          "lon": 5.1875,
+          "notes": "Lavender peak is typically late June into July — may not be fully purple yet on the 16th."
+        },
+        {
+          "name": "Gordes Viewpoint (Belvédère)",
+          "kind": "viewpoint",
+          "lat": 43.9078,
+          "lon": 5.1958,
+          "notes": "Iconic Gordes-on-the-cliff shot. Best at sunset."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-17",
+      "day_num": 6,
+      "label": "Gordes → Avignon (lunch + Palais des Papes) → Cassis",
+      "lodging": {
+        "name": "Cassis (lodging TBD)",
+        "city": "Cassis, France",
+        "lat": 43.2148,
+        "lon": 5.5394
+      },
+      "notes": "Slow Gordes breakfast, then 45-min drive to Avignon. Lunch at Place de l'Horloge, walk the Palais des Papes (book ahead online to skip the line), then Rocher des Doms for the Pont d'Avignon view. ~1h15 onward to Cassis for harbor + swim + seafood dinner. Early night — Calanques start at dawn tomorrow.",
+      "drive_from": {
+        "lat": 43.9114,
+        "lon": 5.2002,
+        "name": "Gordes",
+        "mode": "drive",
+        "route_via": [
+          {"name": "Avignon", "lat": 43.9508, "lon": 4.8077}
+        ]
+      },
+      "stops": [
+        {
+          "name": "Place de l'Horloge (Avignon — Lunch)",
+          "kind": "lunch",
+          "lat": 43.9496,
+          "lon": 4.8067,
+          "notes": "Main square in the old city. Cafés and brasseries for lunch. Park at Parking du Palais des Papes (underground, in the old town) or Parking des Italiens (shuttle into the center)."
+        },
+        {
+          "name": "Palais des Papes (Avignon)",
+          "kind": "monument",
+          "lat": 43.9508,
+          "lon": 4.8077,
+          "notes": "Largest Gothic palace in Europe — 14th-century papal seat. Self-guided audio tour ~1 hr. Book online to skip the line."
+        },
+        {
+          "name": "Rocher des Doms / Pont d'Avignon view",
+          "kind": "viewpoint",
+          "lat": 43.9522,
+          "lon": 4.8081,
+          "notes": "Gardens on the rocky outcrop next to the Palais. Free, ~10-min walk-through, and gives you the best view of Pont Saint-Bénézet (the famous half-bridge) without paying to walk on it."
+        },
+        {
+          "name": "Cassis Harbor (Port)",
+          "kind": "harbor",
+          "lat": 43.2148,
+          "lon": 5.5394,
+          "notes": "Walk the harbor, dinner here."
+        },
+        {
+          "name": "Plage de la Grande Mer",
+          "kind": "beach-optional",
+          "lat": 43.2153,
+          "lon": 5.5414,
+          "notes": "Town beach. Quick swim if energy."
+        },
+        {
+          "name": "Cap Canaille viewpoint",
+          "kind": "viewpoint-optional",
+          "lat": 43.1953,
+          "lon": 5.5675,
+          "notes": "Highest sea cliff in France. Drive up if time — sunset spot."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-18",
+      "day_num": 7,
+      "label": "Calanques (Cassis) → Perpignan (drop car)",
+      "lodging": {
+        "name": "Perpignan (lodging TBD — aim near Gare or Place de la République)",
+        "city": "Perpignan, France",
+        "lat": 42.6987,
+        "lon": 2.8954
+      },
+      "notes": "EARLY START. Hike Port-Miou → Port-Pin → En-Vau viewpoint (descend if the group is up for it). Back to Cassis, quick lunch, then ~4h drive to Perpignan via the coastal A50/A55/A9. Drop the rental at Gare de Perpignan — it's the easiest return point, walkable to most central hotels, and you board the train to Barcelona from the same station tomorrow. Evening: Le Castillet at golden hour + tapas in the Old Town. Check Calanques access the day before — fire-risk closures possible in summer.",
+      "drive_from": {"lat": 43.2148, "lon": 5.5394, "name": "Cassis", "mode": "drive"},
+      "stops": [
+        {
+          "name": "Calanque de Port-Miou",
+          "kind": "calanque",
+          "lat": 43.2128,
+          "lon": 5.5161,
+          "notes": "~30 min on foot from Cassis. Easiest of the three."
+        },
+        {
+          "name": "Calanque de Port-Pin",
+          "kind": "calanque",
+          "lat": 43.2089,
+          "lon": 5.5108,
+          "notes": "~45 min from Cassis. Small pine-fringed cove."
+        },
+        {
+          "name": "Calanque d'En-Vau (Viewpoint)",
+          "kind": "calanque",
+          "lat": 43.2056,
+          "lon": 5.5061,
+          "notes": "~90 min–2 hr from Cassis via Port-Pin. Steep final descent if going to the beach."
+        },
+        {
+          "name": "Gare de Perpignan (Rental Car Drop)",
+          "kind": "logistics",
+          "lat": 42.6997,
+          "lon": 2.8736,
+          "notes": "Drop the car here. All major chains (Hertz, Europcar, Avis, Sixt) have desks at the station. Salvador Dalí once called this station the 'center of the universe' — there's a plaque inside. From here, walk or short taxi to the hotel. Public transport: Sankéo city buses run from the station; taxis line up outside; Uber operates in Perpignan."
+        },
+        {
+          "name": "Le Castillet",
+          "kind": "viewpoint",
+          "lat": 42.7000,
+          "lon": 2.8964,
+          "notes": "14th-century red-brick gate, now the city symbol. Climb for a view at sunset."
+        },
+        {
+          "name": "Place de la Loge (Old Town)",
+          "kind": "neighborhood",
+          "lat": 42.6989,
+          "lon": 2.8967,
+          "notes": "Heart of the old town. Tapas + dinner here."
+        },
+        {
+          "name": "Palace of the Kings of Majorca",
+          "kind": "monument-optional",
+          "lat": 42.6917,
+          "lon": 2.8961,
+          "notes": "Medieval fortress on the hill above town. Skip if energy is low — Le Castillet is more iconic."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-19",
+      "day_num": 8,
+      "label": "Perpignan → Barcelona (train)",
+      "lodging": {
+        "name": "Barcelona (lodging TBD)",
+        "city": "Barcelona, Spain",
+        "lat": 41.3851,
+        "lon": 2.1734
+      },
+      "notes": "Slow morning in Perpignan (coffee, Place de la République wander). Walk back to Gare de Perpignan and train to Barcelona Sants. Direct trains run ~1h25–1h45 — TGV INOUI and Renfe AVE both serve the line; book ahead for cheaper fares. Arrive Barcelona in the afternoon, real evening in the city.",
+      "drive_from": {"lat": 42.6987, "lon": 2.8954, "name": "Perpignan", "mode": "train"},
+      "stops": [
+        {
+          "name": "Place de la République (Perpignan)",
+          "kind": "morning",
+          "lat": 42.6982,
+          "lon": 2.8963,
+          "notes": "Cafés on the square. Easy morning before the train."
+        },
+        {
+          "name": "Gare de Perpignan (Board Train)",
+          "kind": "logistics",
+          "lat": 42.6997,
+          "lon": 2.8736,
+          "notes": "Direct trains Perpignan → Barcelona Sants. ~1h25–1h45. TGV INOUI (SNCF) + AVE (Renfe). Book on sncf-connect.com or renfe.com."
+        },
+        {
+          "name": "Barcelona Sants Station (Arrival)",
+          "kind": "logistics",
+          "lat": 41.3793,
+          "lon": 2.1404,
+          "notes": "Main BCN station. Metro L3/L5 or taxi to your hotel."
+        },
+        {
+          "name": "Barri Gòtic (Barcelona)",
+          "kind": "neighborhood",
+          "lat": 41.3833,
+          "lon": 2.1769,
+          "notes": "Evening wander on arrival."
+        },
+        {
+          "name": "La Barceloneta",
+          "kind": "neighborhood-optional",
+          "lat": 41.3784,
+          "lon": 2.1925,
+          "notes": "Dinner option by the water."
+        }
+      ]
+    },
+    {
+      "date": "2026-06-20",
+      "day_num": 9,
+      "label": "Barcelona — Depart",
+      "lodging": null,
+      "notes": "Leave in the morning.",
+      "stops": [
+        {
+          "name": "Barcelona–El Prat Airport (BCN)",
+          "kind": "departure",
+          "lat": 41.2974,
+          "lon": 2.0833,
+          "notes": "Departure airport."
+        }
+      ]
+    }
+  ]
+}
